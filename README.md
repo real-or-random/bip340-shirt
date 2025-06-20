@@ -1,3 +1,5 @@
+**Update: You can now buy the t-shirt with a Blockstream Research branding from the [Blockstream Store](https://store.blockstream.com/products/schnorr-signatures-t-shirt)!**
+
 # BIP340 for Shirts
 
 An implementation of the BIP340 (Schnorr signatures) verification algorithm,
