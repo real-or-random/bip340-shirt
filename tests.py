@@ -20,8 +20,6 @@ def main():
 # The following list of test vectors is based on the file
 # https://github.com/bitcoin/bips/blob/master/bip-0340/test-vectors.csv .
 # authored by Pieter Wuille, Jonas Nick, and Tim Ruffing.
-# It is licensed under the BSD-2-Clause license, see
-# https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki#copyright .
 TEST_VECTORS = [
     (
         "0",

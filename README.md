@@ -9,7 +9,7 @@ See [bip340_shirt.py](bip340_shirt.py) for the code.
 We recommend not to use this code in production, unless your product is a shirt.
 
 ## Copyright
-Except where stated otherwise, this work by Tim Ruffing and Pieter Wuille is
+This work by Tim Ruffing and Pieter Wuille is
 made available under [CC0 1.0 Universal](COPYING.txt).
 
 ## Reporting a Vulnerability

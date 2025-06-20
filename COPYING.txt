@@ -1,5 +1,5 @@
-Except where stated otherwise, this work by Tim Ruffing and Pieter Wuille is
-made available under CC0 1.0 Universal, see below for the full text.
+This work by Tim Ruffing and Pieter Wuille is made available under
+CC0 1.0 Universal, see below for the full text.
 
 
 Creative Commons Legal Code
